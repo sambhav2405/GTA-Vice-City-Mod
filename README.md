@@ -22,20 +22,19 @@ Legacy edition is not tested.
 
 ## Install
 
-You need these first (not included, they are not ours):
+1. Download `Ares_GTAV_Mods.zip` from [Releases](../../releases/latest), close the game and extract all of it.
+2. Double-click `INSTALL.bat` and drag your game folder into the window. It does the rest:
+   - copies the mods,
+   - if [ScriptHookV](http://www.dev-c.com/gtav/scripthookv/) is missing, opens the official page; press Download there,
+     then Enter in the window, and it places `ScriptHookV.dll` and the ASI loader for you,
+   - asks before turning BattlEye off.
 
-1. [ScriptHookV from the official site](http://www.dev-c.com/gtav/scripthookv/). Copy `ScriptHookV.dll` and `dinput8.dll` from its `bin` folder into the game folder.
-2. BattlEye turned off (Rockstar Games Launcher settings for the game).
-3. An XInput (Xbox style) controller for vibration.
-
-Then:
-
-1. Download `Ares_GTAV_Mods.zip` from [Releases](../../releases/latest) and extract all of it.
-2. Close the game and double-click `INSTALL.bat`. If it asks, drag your game folder into the window.
-   Windows may warn about a downloaded script. You can open `INSTALL.bat` in Notepad to read it,
-   or skip it and copy the files into the folder that has `GTA5_Enhanced.exe` yourself.
+   Windows may warn about a downloaded script. You can open `INSTALL.bat` in Notepad and read it first.
 3. Start Story Mode and wait about 30 seconds. The mods are on by default; press **F7** for the menu.
 4. Turn the game's own controller vibration off, so the two do not mix.
+
+ScriptHookV is not included here; it belongs to its author. Vibration needs an XInput (Xbox style) controller.
+Manual install steps are in `ARES_README.txt`.
 
 ## Buttons
 
@@ -54,8 +53,8 @@ Settings are in the `.ini` and `.txt` files next to the mods. `ARES_README.txt` 
 
 ## Hinglish me
 
-Releases se zip download karo, extract karo, `INSTALL.bat` chalao. ScriptHookV official site se alag
-se dalna padta hai. Game me Story Mode kholo aur **F7** dabao.
+Releases se zip download karo, extract karo, `INSTALL.bat` chalao aur jo wo bole wo karo.
+Game me Story Mode kholo aur **F7** dabao.
 
 ## Source
 

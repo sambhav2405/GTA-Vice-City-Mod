@@ -10,25 +10,26 @@ KYA MILEGA
 - AresLock    : locked gaadi ki khidki tod kar andar ghuso
 - AresTraffic : sadak par aam log bhi mehngi / muscle gaadiyan chalayen
 
-PEHLE YE CHAHIYE (zip me NAHI hai)
-1. GTA V. Ye Enhanced version (1.0.811.8) par bana hai. Legacy par test nahi kiya.
-2. ScriptHookV - sirf official site se: http://www.dev-c.com/gtav/scripthookv/
-   Uske zip ke "bin" folder se ScriptHookV.dll aur dinput8.dll (ASI loader)
-   game folder me daalo.
-   (Jis PC par bana: ScriptHookV 3751.0 / 1013.29)
-3. BattlEye band (Rockstar Launcher > Settings > GTA V Enhanced, ya launch option -nobattleye).
-4. Vibration ke liye XInput (Xbox jaisa) controller. PS controller par test nahi kiya.
+SABSE AASAAN INSTALL
+1. Game band karo. Zip ko poora extract karo.
+2. INSTALL.bat par double-click karo, game folder drag karke Enter dabao.
+3. Wo ScriptHookV maange to khuli hui official page par Download dabao, phir
+   window me Enter. Baaki files wo khud sahi jagah daal dega.
+4. BattlEye wale sawaal par Y likho.
+5. Game chalao, Story Mode, 30 second baad F7. Game Settings me controller
+   Vibration OFF kar do.
 
-INSTALL (do me se koi ek tareeka)
-A) Zip extract karo aur INSTALL.bat par double-click karo. Wo game folder poochega
-   aur files khud copy kar dega.
-B) Ya haath se:
-1. Game band karo.
-2. Is zip ki saari files wahan paste karo jahan GTA5_Enhanced.exe hai.
-   (AresSource folder sirf code hai, game ko uski zaroorat nahi.)
-3. Game chalao, Story Mode kholo. Mods 20-30 second me chalu ho jate hain.
-4. Game Settings me controller Vibration OFF kar do, warna dono vibration mil jayengi.
-Alag se kuch set nahi karna: har mod apni settings usi folder se khud padhta hai.
+CHAHIYE
+- GTA V Enhanced (1.0.811.8 par bana hai). Legacy par test nahi kiya.
+- ScriptHookV, sirf official site se: http://www.dev-c.com/gtav/scripthookv/
+  (zip me NAHI hai)
+- Vibration ke liye XInput (Xbox jaisa) controller. PS controller par test nahi kiya.
+
+HAATH SE INSTALL (agar bat na chalani ho)
+1. ScriptHookV zip ke "bin" folder se ScriptHookV.dll aur xinput1_4.dll game
+   folder me daalo (Legacy me xinput1_4.dll ki jagah dinput8.dll).
+2. Is zip ki Ares files wahan paste karo jahan GTA5_Enhanced.exe hai.
+3. BattlEye band karo.
 
 BUTTONS (keyboard)
 F7          Menu kholo / band
