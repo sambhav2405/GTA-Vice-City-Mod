@@ -1,0 +1,7 @@
+Khud build karne ke liye (zaroori nahi):
+ScriptHookV SDK (dev-c.com) ke inc folder ki headers yahan "inc" me rakho aur main.h me
+"#define IMPORT __declspec(dllimport)" ko khali "#define IMPORT" kar do. Phir:
+
+pip install ziglang
+python -m ziglang c++ -target x86_64-windows-gnu -O2 -s -shared -std=c++17 -I inc AresSpawn.cpp -o AresSpawn.asi
+(AresHaptics.cpp ke liye aakhir me -lws2_32 bhi lagao.)

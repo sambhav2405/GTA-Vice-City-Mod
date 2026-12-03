@@ -1,0 +1,201 @@
+# ARES MENU ki list. Har [Section] menu me ek category ban jati hai.
+# Item ka format:  model|Dikhne wala naam    ya    weapon:WEAPON_NAAM|naam
+# Add-on gaadiyan "Add-on cars" me apne aap aati hain (AddonSpawner se). Jo model game me nahi hota wo crash nahi karta.
+
+[Teleport]
+tpwp|Map waypoint par teleport
+tp:-2352,3251,32.8|Fort Zancudo military base (GTA ka apna)
+tp:-1337,-3044,13.9|LSIA airport (GTA ka apna)
+tp:3617,3739,28|Humane Labs (GTA ka apna)
+
+[Supercars]
+adder|Adder
+zentorno|Zentorno
+t20|T20
+osiris|Osiris
+entityxf|Entity XF
+turismor|Turismo R
+vacca|Vacca
+infernus|Infernus
+cheetah|Cheetah
+reaper|Reaper
+fmj|FMJ
+pfister811|811
+nero|Nero
+nero2|Nero Custom
+tempesta|Tempesta
+vagner|Vagner
+xa21|XA-21
+tyrant|Tyrant
+taipan|Taipan
+visione|Visione
+deveste|Deveste Eight
+krieger|Krieger
+thrax|Thrax
+emerus|Emerus
+zorrusso|Zorrusso
+autarch|Autarch
+sc1|SC1
+italigtb2|Itali GTB Custom
+penetrator|Penetrator
+bullet|Bullet
+
+[Sports]
+comet2|Comet
+comet5|Comet SR
+elegy2|Elegy RH8
+jester|Jester
+jester3|Jester Classic
+massacro|Massacro
+pariah|Pariah
+schafter3|Schafter V12
+sultanrs|Sultan RS
+raptor|Raptor
+ninef|9F
+carbonizzare|Carbonizzare
+feltzer2|Feltzer
+furoregt|Furore GT
+banshee2|Banshee 900R
+neon|Neon
+
+[Muscle / Classic]
+gauntlet|Gauntlet
+dominator3|Dominator GTX
+gauntlet4|Gauntlet Hellfire
+sabregt2|Sabre Turbo
+phoenix|Phoenix
+buccaneer2|Buccaneer Custom
+tampa|Tampa
+vigero|Vigero
+stingergt|Stinger GT
+zion3|Zion Classic
+jb700|JB 700
+
+[Bikes]
+bati|Bati 801
+bati2|Bati 801RR
+akuma|Akuma
+hakuchou2|Hakuchou Drag
+shotaro|Shotaro (electric)
+sanchez|Sanchez
+double|Double-T
+vader|Vader
+nightblade|Nightblade
+oppressor2|Oppressor Mk II
+
+[Off-road / SUV]
+bifta|Bifta
+kalahari|Kalahari
+sandking|Sandking
+mesa3|Mesa Merryweather
+trophytruck|Trophy Truck
+dubsta3|Bubsta 6x6
+monster|Monster
+rebel2|Rebel
+caracara|Caracara
+hellion|Hellion
+
+[Electric]
+voltic|Voltic
+voltic2|Rocket Voltic
+raiden|Raiden
+neon|Neon
+cyclone|Cyclone
+cyclone2|Cyclone II
+tezeract|Tezeract
+imorgon|Imorgon
+iwagen|Iwagen
+omnisegt|Omnis e-GT
+surge|Surge
+khamelion|Khamelion
+dilettante|Dilettante
+dilettante2|Dilettante (hybrid)
+shotaro|Shotaro bike
+caddy|Caddy
+airtug|Airtug
+
+[Military]
+rhino|Rhino tank
+khanjali|Khanjali tank
+scarab|Scarab
+chernobog|Chernobog (missile)
+apc|APC (missile)
+halftrack|Half-track
+insurgent|Insurgent
+insurgent3|Insurgent Pick-Up
+barracks|Barracks
+barracks2|Barracks Semi
+crusader|Crusader
+cargobob|Cargobob
+minitank|RC Tank
+
+[Air defence / Missile]
+apc|APC missile vehicle
+vigilante|Vigilante (missiles)
+scramjet|Scramjet (missiles)
+oppressor2|Oppressor Mk II (missiles)
+hunter|Hunter heli (missiles)
+akula|Akula heli (missiles)
+strikeforce|B-11 Strikeforce
+trailersmall2|Anti-Aircraft trailer
+avenger|Avenger
+stromberg|Stromberg
+deluxo|Deluxo
+
+[Helicopters]
+maverick|Maverick
+supervolito2|SuperVolito Carbon
+swift2|Swift Deluxe
+frogger|Frogger
+polmav|Police Maverick
+buzzard|Buzzard
+savage|Savage
+hunter|Hunter
+akula|Akula
+valkyrie|Valkyrie
+annihilator|Annihilator
+havok|Havok
+seasparrow|Sea Sparrow
+
+[Planes / Jets]
+lazer|Lazer jet
+hydra|Hydra jet
+molotok|V-65 Molotok
+strikeforce|B-11 Strikeforce
+rogue|Rogue
+starling|Starling
+pyro|Pyro
+besra|Besra
+luxor2|Luxor Deluxe
+nimbus|Nimbus
+vestra|Vestra
+shamal|Shamal
+miljet|Miljet
+titan|Titan
+mogul|Mogul
+bombushka|Bombushka
+tula|Tula
+volatol|Volatol
+
+[Boats / Water]
+seashark|Sea Shark
+jetmax|Jetmax
+dinghy|Dinghy
+speeder|Speeder
+marquis|Marquis yacht
+toro|Toro
+squalo|Squalo
+submersible|Submarine
+kosatka|Kosatka
+
+[Weapons]
+weapon:WEAPON_HOMINGLAUNCHER|Homing missile launcher
+weapon:WEAPON_RPG|RPG
+weapon:WEAPON_MINIGUN|Minigun
+weapon:WEAPON_RAILGUN|Railgun
+weapon:WEAPON_GRENADELAUNCHER|Grenade launcher
+weapon:WEAPON_COMPACTLAUNCHER|Compact launcher
+weapon:WEAPON_FIREWORK|Firework launcher
+weapon:WEAPON_CARBINERIFLE|Carbine rifle
+weapon:WEAPON_SNIPERRIFLE|Sniper rifle
+weapon:WEAPON_STICKYBOMB|Sticky bombs
